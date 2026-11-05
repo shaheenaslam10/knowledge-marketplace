@@ -6,10 +6,10 @@
     "packages/*"
   ],
   "scripts": {
-    "dev": "npm --workspace=@hem/web run dev",
-    "dev:web": "npm --workspace=@hem/web run dev",
-    "dev:admin": "npm --workspace=@hem/admin run dev",
-    "build": "npm run --workspaces --if-present build",
+    "dev": "node init && npm --workspace=@hem/web run dev",
+    "dev:web": "node init && npm --workspace=@hem/web run dev",
+    "dev:admin": "node init && npm --workspace=@hem/admin run dev",
+    "build": "node init && npm run --workspaces --if-present build",
     "lint": "npm run --workspaces --if-present lint",
     "typecheck": "npm run --workspaces --if-present typecheck",
     "test": "vitest run"
