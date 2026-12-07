@@ -25,9 +25,13 @@ test-results/
 playwright-report/
 
 # ---- Env & secrets (NEVER commit real values) ----
-.env
-.env.*
 !.env.example
+!.env.prod.example
+# Filled-in deployment env files live only on the deploy host.
+
+# ---- Deploy state (records the running release for rollback) ----
+.deploy-state-*
+staticfiles/
 
 # ---- Local data / media ----
 var/
@@ -38,10 +42,10 @@ backups/
 
 # ---- Editors / OS ----
 .idea/
-.vscode/
 .DS_Store
 Thumbs.db
 
 # ---- Misc ----
 *.log
 tmp/
+config.bat
